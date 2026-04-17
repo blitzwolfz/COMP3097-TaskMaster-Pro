@@ -50,11 +50,14 @@ struct PersistenceController {
         let count = (try? context.count(for: request)) ?? 0
         guard count == 0 else { return }
 
+        // Name / colour-hex pairs for the four built-in categories. Colours
+        // roughly follow Apple's system palette so they remain legible in
+        // both light and dark modes.
         let defaults = [
             ("Personal", "#007AFF"),
-            ("Work", "#FF9500"),
-            ("School", "#34C759"),
-            ("Finance", "#FF3B30")
+            ("Work",     "#FF9500"),
+            ("School",   "#34C759"),
+            ("Finance",  "#FF3B30")
         ]
 
         for (name, color) in defaults {
@@ -67,5 +70,4 @@ struct PersistenceController {
 
         try? context.save()
     }
-
 }
