@@ -33,8 +33,9 @@ struct StatusBadgeView: View {
     }
 
     var body: some View {
-        Text(status)
-            .font(.system(size: 11, weight: .semibold))
+        Text(status.uppercased())
+            .font(.system(size: 10, weight: .bold))
+            .tracking(0.5)
             .foregroundColor(.white)
             .padding(.horizontal, 10)
             .padding(.vertical, 4)
