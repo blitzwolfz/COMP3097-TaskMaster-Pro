@@ -64,7 +64,7 @@ struct TaskDetailView: View {
 
                     // Details card
                     VStack(alignment: .leading, spacing: 12) {
-                        DetailRow(label: "Category", value: "\(task.category ?? "") · COMP3097")
+                        DetailRow(label: "Category", value: task.category ?? "Uncategorised")
                         DetailRow(label: "Type", value: task.taskType ?? "Standard")
                         HStack {
                             Text("Priority")
