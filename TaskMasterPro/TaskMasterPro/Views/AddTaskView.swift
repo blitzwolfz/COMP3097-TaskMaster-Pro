@@ -222,10 +222,10 @@ struct AddTaskView: View {
                             .foregroundColor(.white)
                             .frame(maxWidth: .infinity)
                             .padding(.vertical, 16)
-                            .background(title.isEmpty ? Color.gray : Color.blue)
+                            .background(canSave ? Color.blue : Color.gray)
                             .cornerRadius(14)
                     }
-                    .disabled(title.isEmpty)
+                    .disabled(!canSave)
                     .padding(.top, 8)
                 }
                 .padding(16)
@@ -251,6 +251,13 @@ struct AddTaskView: View {
                 }
             }
         }
+    }
+
+    // True only when all required fields are populated. Currently the
+    // title is the only mandatory field, but centralising the check here
+    // makes it easy to add more later without touching the button site.
+    private var canSave: Bool {
+        !title.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty
     }
 
     private func saveTask() {
