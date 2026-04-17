@@ -35,8 +35,11 @@ class TaskViewModel: ObservableObject {
 
     func fetchTasks() {
         let request: NSFetchRequest<TaskEntity> = TaskEntity.fetchRequest()
+        // Primary sort: earliest due date first. Tie-break on creationDate
+        // so tasks added later appear below ones already on that day.
         request.sortDescriptors = [
-            NSSortDescriptor(keyPath: \TaskEntity.dueDate, ascending: true)
+            NSSortDescriptor(keyPath: \TaskEntity.dueDate, ascending: true),
+            NSSortDescriptor(keyPath: \TaskEntity.creationDate, ascending: true)
         ]
         do {
             tasks = try viewContext.fetch(request)
