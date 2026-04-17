@@ -23,7 +23,7 @@ struct CalendarTabView: View {
     @State private var showingDetail = false
 
     private let calendar = Calendar.current
-    private let daysOfWeek = ["Su", "Mo", "Tu", "We", "Th", "Fr", "Sa"]
+    private let daysOfWeek = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"]
 
     var body: some View {
         NavigationStack {
