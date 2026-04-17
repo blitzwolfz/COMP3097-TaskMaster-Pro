@@ -1,3 +1,17 @@
+//
+//  StatusBadgeView.swift
+//  TaskMaster Pro
+//
+//  COMP3097 - Mobile Application Development II
+//  Group 2:
+//    Samin Qureshi       (101534641)
+//    Pierre-Anthony Eid  (101529840)
+//    Soman Ahmad         (100974825)
+//
+//  Small coloured badge displaying a task's status. Colour is derived
+//  from the status string (Done, In Progress, Pending, Overdue).
+//
+
 import SwiftUI
 
 struct StatusBadgeView: View {
