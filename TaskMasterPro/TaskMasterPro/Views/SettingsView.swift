@@ -98,6 +98,13 @@ struct SettingsView: View {
                         Text("Group 2")
                             .foregroundColor(.secondary)
                     }
+
+                    HStack {
+                        Text("Course")
+                        Spacer()
+                        Text("COMP3097 - W26")
+                            .foregroundColor(.secondary)
+                    }
                 }
             }
             .listStyle(.insetGrouped)
