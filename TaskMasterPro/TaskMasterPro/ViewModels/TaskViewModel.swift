@@ -1,3 +1,18 @@
+//
+//  TaskViewModel.swift
+//  TaskMaster Pro
+//
+//  COMP3097 - Mobile Application Development II
+//  Group 2:
+//    Samin Qureshi       (101534641)
+//    Pierre-Anthony Eid  (101529840)
+//    Soman Ahmad         (100974825)
+//
+//  Central view model coordinating task data for every screen. Handles
+//  Core Data reads/writes, filtering by category and keyword, calendar
+//  look-ups, and automatic overdue detection.
+//
+
 import Foundation
 import CoreData
 import SwiftUI

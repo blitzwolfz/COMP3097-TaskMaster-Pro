@@ -1,3 +1,18 @@
+//
+//  SettingsViewModel.swift
+//  TaskMaster Pro
+//
+//  COMP3097 - Mobile Application Development II
+//  Group 2:
+//    Samin Qureshi       (101534641)
+//    Pierre-Anthony Eid  (101529840)
+//    Soman Ahmad         (100974825)
+//
+//  Holds user preferences using @AppStorage (backed by UserDefaults) so
+//  toggles survive app restarts, and exposes a helper that serialises the
+//  current task list to CSV for the Settings "Export" action.
+//
+
 import Foundation
 import SwiftUI
 
@@ -8,6 +23,9 @@ class SettingsViewModel: ObservableObject {
 
     let priorityOptions = ["Low", "Medium", "High"]
 
+    // Produces a simple comma-separated export of every task. Commas inside
+    // titles/descriptions are substituted with semicolons so they don't
+    // break column alignment in spreadsheet apps.
     func exportCSV(tasks: [TaskEntity]) -> String {
         var csv = "Title,Description,Category,Due Date,Priority,Status,Type\n"
         let formatter = DateFormatter()
