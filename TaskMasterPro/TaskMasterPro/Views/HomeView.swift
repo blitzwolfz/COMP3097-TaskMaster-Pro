@@ -81,7 +81,7 @@ struct HomeView: View {
                         Text("No tasks found")
                             .font(.system(size: 18, weight: .medium))
                             .foregroundColor(.gray)
-                        Text("Tap + to create a new task")
+                        Text("Switch to the Add tab to create a new task")
                             .font(.system(size: 14))
                             .foregroundColor(.secondary)
                     }
