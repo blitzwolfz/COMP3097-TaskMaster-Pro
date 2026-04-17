@@ -32,6 +32,8 @@ struct FilterChipView: View {
                     RoundedRectangle(cornerRadius: 20)
                         .stroke(isSelected ? Color.blue : Color(.systemGray3), lineWidth: 1)
                 )
+                .animation(.easeInOut(duration: 0.15), value: isSelected)
         }
+        .buttonStyle(.plain)
     }
 }
