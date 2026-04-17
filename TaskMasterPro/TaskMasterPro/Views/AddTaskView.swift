@@ -1,3 +1,19 @@
+//
+//  AddTaskView.swift
+//  TaskMaster Pro
+//
+//  COMP3097 - Mobile Application Development II
+//  Group 2:
+//    Samin Qureshi       (101534641)
+//    Pierre-Anthony Eid  (101529840)
+//    Soman Ahmad         (100974825)
+//
+//  Form used both as the "Add" tab (create mode) and as an edit sheet from
+//  TaskDetailView. Collects every field supported by TaskEntity and
+//  adaptively reveals subtask rows or a duration stepper based on the
+//  selected task type.
+//
+
 import SwiftUI
 
 struct AddTaskView: View {

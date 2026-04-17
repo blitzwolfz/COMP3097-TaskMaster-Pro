@@ -1,3 +1,18 @@
+//
+//  TaskDetailView.swift
+//  TaskMaster Pro
+//
+//  COMP3097 - Mobile Application Development II
+//  Group 2:
+//    Samin Qureshi       (101534641)
+//    Pierre-Anthony Eid  (101529840)
+//    Soman Ahmad         (100974825)
+//
+//  Full-screen detail view for a single task. Shows all metadata, any
+//  subtasks (for Checklist-type tasks), and action buttons to mark
+//  complete, edit, or delete the task.
+//
+
 import SwiftUI
 
 struct TaskDetailView: View {
