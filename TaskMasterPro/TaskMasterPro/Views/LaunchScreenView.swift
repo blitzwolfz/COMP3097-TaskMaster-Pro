@@ -1,3 +1,16 @@
+//
+//  LaunchScreenView.swift
+//  TaskMaster Pro
+//
+//  COMP3097 - Mobile Application Development II
+//  Group 2:
+//    Samin Qureshi       (101534641)
+//    Pierre-Anthony Eid  (101529840)
+//    Soman Ahmad         (100974825)
+//
+//  Branded splash screen displayed for a brief moment on cold start.
+//
+
 import SwiftUI
 
 struct LaunchScreenView: View {
