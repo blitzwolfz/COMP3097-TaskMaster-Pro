@@ -45,9 +45,7 @@ struct TaskMasterProApp: App {
             }
             .animation(.easeInOut(duration: 0.5), value: showLaunch)
             .onAppear {
-                // Populate sample tasks on very first launch so the UI is not
-                // empty during demos. No-op once the store contains data.
-                PersistenceController.seedDummyTasks(context: persistenceController.container.viewContext)
+                // Tasks are entirely user-generated; no seed data is inserted.
                 DispatchQueue.main.asyncAfter(deadline: .now() + 2.0) {
                     showLaunch = false
                 }

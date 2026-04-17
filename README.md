@@ -68,7 +68,7 @@ TaskMasterPro/
 2. Select an iPhone simulator or physical device running iOS 16+
 3. Press Cmd+R to build and run
 
-The app seeds sample tasks and default categories on first launch. No external dependencies or package managers are required.
+The app ships with the four default categories pre-seeded and starts with an empty task list — all tasks are created by the user. No external dependencies or package managers are required.
 
 ## Screens
 
