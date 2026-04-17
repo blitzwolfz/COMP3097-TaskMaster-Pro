@@ -33,8 +33,10 @@ class SettingsViewModel: ObservableObject {
         formatter.timeStyle = .short
 
         for task in tasks {
-            let title = (task.title ?? "").replacingOccurrences(of: ",", with: ";")
-            let desc = (task.taskDescription ?? "").replacingOccurrences(of: ",", with: ";")
+            // Strip commas (column separator) and newlines (row separator)
+            // out of free-text fields so the generated CSV stays well-formed.
+            let title = sanitize(task.title)
+            let desc = sanitize(task.taskDescription)
             let cat = task.category ?? ""
             let due = task.dueDate != nil ? formatter.string(from: task.dueDate!) : ""
             let priority = task.priority ?? ""
@@ -43,5 +45,12 @@ class SettingsViewModel: ObservableObject {
             csv += "\(title),\(desc),\(cat),\(due),\(priority),\(status),\(type)\n"
         }
         return csv
+    }
+
+    private func sanitize(_ value: String?) -> String {
+        return (value ?? "")
+            .replacingOccurrences(of: ",", with: ";")
+            .replacingOccurrences(of: "\n", with: " ")
+            .replacingOccurrences(of: "\r", with: " ")
     }
 }
