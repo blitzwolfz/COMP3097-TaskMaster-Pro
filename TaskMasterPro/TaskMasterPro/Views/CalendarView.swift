@@ -1,3 +1,18 @@
+//
+//  CalendarView.swift
+//  TaskMaster Pro
+//
+//  COMP3097 - Mobile Application Development II
+//  Group 2:
+//    Samin Qureshi       (101534641)
+//    Pierre-Anthony Eid  (101529840)
+//    Soman Ahmad         (100974825)
+//
+//  Monthly calendar screen. Lays out a 7-column grid of day cells with a
+//  coloured dot indicating the most urgent task on each day, and lists
+//  the selected day's tasks beneath the grid.
+//
+
 import SwiftUI
 
 struct CalendarTabView: View {

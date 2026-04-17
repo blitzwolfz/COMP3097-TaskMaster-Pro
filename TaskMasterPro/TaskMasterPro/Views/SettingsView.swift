@@ -1,3 +1,18 @@
+//
+//  SettingsView.swift
+//  TaskMaster Pro
+//
+//  COMP3097 - Mobile Application Development II
+//  Group 2:
+//    Samin Qureshi       (101534641)
+//    Pierre-Anthony Eid  (101529840)
+//    Soman Ahmad         (100974825)
+//
+//  User preferences and data-management screen. Exposes dark mode,
+//  notification and default-priority preferences, CSV export of tasks,
+//  bulk clear of completed tasks, and version/group info.
+//
+
 import SwiftUI
 
 struct SettingsView: View {
