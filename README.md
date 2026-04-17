@@ -27,6 +27,7 @@ The app provides structured task management with support for three task types (S
 - CSV export for task data backup
 - Configurable default priority and notification preferences
 - Persistent local storage via Core Data
+- Live keyword search across task titles and descriptions
 
 ## Technology Stack
 
